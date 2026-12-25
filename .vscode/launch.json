@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/alinamukhtarpatel/Desktop/dsa major project",
+      "program": "/Users/alinamukhtarpatel/Desktop/dsa major project/build/Debug/outDebug"
+    }
+  ]
+}
